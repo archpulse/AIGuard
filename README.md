@@ -53,8 +53,8 @@ To fail only on Critical severity:
 
 ```text
   ╭──────────────────────────────────────────────────────────╮
-  │  🛡  AIGuard v0.1.0                                   │
-  │  AI-Generated Code Security Scanner                   │
+  │  🛡  AIGuard v0.1.0                                                │
+  │  AI-Generated Code Security Scanner                              │
   ╰──────────────────────────────────────────────────────────╯
 
   Scanning: test_samples/
