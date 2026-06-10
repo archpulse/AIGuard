@@ -1,0 +1,13 @@
+[package]
+name = "vulnerable-app"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# DEP-002: Git URL dependency
+serde = { git = "http://github.com/serde-rs/serde" }
+
+# DEP-003: Insecure HTTP Registry
+# Example of using a custom insecure registry in a config
+[registries]
+insecure = { index = "http://crates.io/api/v1/crates" }

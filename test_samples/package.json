@@ -1,0 +1,16 @@
+{
+    "name": "vulnerable-ai-app",
+    "version": "1.0.0",
+    "description": "AI-generated app with insecure dependency configuration",
+    "main": "vulnerable_server.js",
+    "dependencies": {
+        "express": "*",
+        "lodash": "*",
+        "js-yaml": "*",
+        "request": "^2.88.0",
+        "moment": "^2.29.0"
+    },
+    "devDependencies": {
+        "mocha": "*"
+    }
+}
